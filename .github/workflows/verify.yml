@@ -1,0 +1,50 @@
+name: Verify catalogue
+
+# A pull request opened with GITHUB_TOKEN starts no workflow, so the weekly job runs `check` itself.
+# This one covers pull requests pushed by people (a converter bump in tool.toml, a review-table row):
+# it reruns `convert` and `check` and fails when the committed output differs.
+on:
+  pull_request:
+    branches: [catalogue]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Upstream main
+        run: |
+          git fetch --no-tags https://github.com/inkstitch/embroidery-fonts.git main:upstream-main
+          git worktree add ../upstream upstream-main
+      - name: Pinned converter
+        id: tool
+        run: echo "commit=$(sed -n 's/^commit = "\(.*\)"/\1/p' tool.toml)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: curvyo/curvyo
+          ref: ${{ steps.tool.outputs.commit }}
+          path: converter
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: converter
+      - name: Build the converter
+        run: cargo build --release --locked -p curvyo-stitchfonts-ctl --manifest-path converter/Cargo.toml
+      - name: Convert, check, compare
+        run: |
+          tool="$PWD/converter/target/release/curvyo-stitchfonts"
+          for d in ../upstream/src/*/; do
+            n=$(basename "$d")
+            printf '%s\t%s\n' "$n" "$(git -C ../upstream log -1 --format='%H%x09%ct' -- "src/$n")"
+          done > "$RUNNER_TEMP/commits.tsv"
+          "$tool" convert --upstream ../upstream/src --commits "$RUNNER_TEMP/commits.tsv" --review review/underlying.toml --out .
+          "$tool" check --catalogue . --review review/underlying.toml --upstream ../upstream/src
+          if [ -n "$(git status --porcelain -- . ':!README.md' ':!pr-body.md')" ]; then
+            git status --short -- . ':!README.md' ':!pr-body.md'
+            echo "The committed output differs from a fresh conversion." >&2
+            exit 1
+          fi

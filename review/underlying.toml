@@ -8,3 +8,449 @@
 # author = "Name"
 # credit = "Font Name by Name"
 # note = "What was read."
+
+[abecedaire]
+underlying = "none"
+author = "Françoise Lapierre Baillet"
+credit = "Abécédaire AGS by Françoise Lapierre Baillet, CC BY-SA 4.0"
+note = "Own CC BY-SA 4.0; created for Ink/Stitch."
+
+[abecedaire_small]
+underlying = "none"
+author = "Françoise Lapierre Baillet"
+credit = "Abécédaire AGS Small by Françoise Lapierre Baillet, CC BY-SA 4.0"
+note = "Own CC BY-SA 4.0; created for Ink/Stitch."
+
+[allegria20]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[allegria55]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[ambigue]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[amitaclo]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[amitaclo_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[animals]
+underlying = "OFL-1.1"
+note = "OFL; emoji parts used with the author's explicit permission for OFL Ink/Stitch fonts."
+
+[animaux]
+underlying = "OFL-1.1"
+note = "OFL; emoji parts used with the author's explicit permission for OFL Ink/Stitch fonts."
+
+[apesplit]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[apex_lake]
+underlying = "LicenseRef-public-domain"
+author = "Françoise Lapierre Baillet"
+credit = "Apex Lake adapted by Françoise Lapierre Baillet from JLH Fonts Apex Lake (public domain), CC BY-SA 4.0"
+note = "Underlying: JLH Fonts terms say public domain, free to modify and distribute."
+
+[art_nouveau]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[auberge_marif]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[auberge_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[aventurina]
+underlying = "freeware"
+ink_stitch_only = true
+note = "Underlying free use, permission by message for Ink/Stitch."
+
+[barstitch_bold]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[barstitch_cloudy]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[barstitch_crosses]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+# barstitch_mandala: OFL (Barlow), reviewed, but its specimen.svg is 1.4 MiB, over the 1 MiB picture limit;
+# the row stays out until the converter turns an over-limit picture into a reason (see the pull request).
+
+[barstitch_regular]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[barstitch_textured]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[bluenesia_satin]
+underlying = "freeware"
+note = "Underlying free for personal and commercial use, no explicit right to modify and redistribute."
+
+[braille]
+underlying = "none"
+author = "Chantal Clot-Grangeat"
+credit = "BrailleCC by Chantal Clot-Grangeat and Marie-Françoise Bris, CC BY-SA 4.0"
+note = "Own CC BY-SA 4.0; created for Ink/Stitch."
+
+[caffeine_tiny]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[califragilistic]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[cats]
+underlying = "CC0-1.0"
+note = "Underlying Cat Font stated CC0; own OFL."
+
+[cherryforinkstitch]
+underlying = "freeware"
+ink_stitch_only = true
+note = "Underlying free use, permission by email for Ink/Stitch."
+
+[cherryforkaalleen]
+underlying = "freeware"
+ink_stitch_only = true
+note = "Underlying free use, permission by email for Ink/Stitch."
+
+[chicken_little]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[chicken_little_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[chicken_scratch]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[chopin]
+underlying = "LicenseRef-public-domain"
+author = "Célia Imbert Sabater"
+credit = "Chopin Script adapted by Célia Imbert Sabater from Chopin Script by Claude Pelletier (Diogène, public domain), CC BY-SA 4.0"
+note = "Underlying: stated public domain (fonts4free)."
+
+[circular_3letters_monogram]
+underlying = "none"
+author = "Ink/Stitch contributors"
+credit = "Circular 3 Letters Monogram, created for Ink/Stitch (author not named upstream), CC BY-SA 4.0"
+note = "Own CC BY-SA 4.0; created for Ink/Stitch; no author named."
+
+[colorful]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[cooper_marif]
+underlying = "OFL-1.1"
+note = "OFL; author agreed by email."
+
+[cyrillic]
+underlying = "OFL-1.1"
+note = "Roboto stated OFL in LICENSE."
+
+[decadent_flowers_monogram]
+underlying = "OFL-1.1"
+note = "Linux Libertine, OFL (also GPL)."
+
+[dejavufont]
+underlying = "Bitstream-Vera"
+author = "@Augusa"
+credit = "DejaVu Serif Condensed (c) Bitstream, Inc. and the DejaVu authors, adapted by @Augusa, CC BY-SA 4.0"
+note = "Underlying: DejaVu/Bitstream Vera licence text in LICENSE; modification needs a name without Bitstream or Vera; the name has neither."
+
+[digory_doodles_bean]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[dinomouse72]
+underlying = "freeware"
+ink_stitch_only = true
+note = "Underlying 1001Fonts FFC; author allows Ink/Stitch use only."
+
+[egyptian]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[egyptian_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[ellenika]
+underlying = "OFL-1.1"
+note = "Clara is OFL or GPL at the user's option; OFL taken."
+
+[eloquent]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[eloquent_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[emilio_20]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[emilio_20_applique]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[emilio_20_bold]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[emilio_20_simple]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[emilio_20_simple_small]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[emilio_20_tartan]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[emilio_20_tricolore]
+underlying = "CC-BY-SA-4.0"
+author = "Célia Imbert Sabater"
+credit = "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0"
+note = "LICENSE says Emilio 20 is CC BY-SA, used with the author's permission; version not stated, 4.0 assumed (Proposal)."
+
+[excalibur_small]
+underlying = "LicenseRef-public-domain"
+author = "Corinne Renaud"
+note = "Own public domain; underlying Excalibur Nouveau stated public domain, free for all uses."
+
+[fold_inkstitch]
+underlying = "OFL-1.1"
+reserved_font_name = "Fold"
+note = "Name Fold Ink/Stitch uses the Reserved Font Name Fold."
+
+[gingo200]
+underlying = "none"
+author = "Sorm Prak"
+credit = "gingo200 by Sorm Prak, CC BY-SA 4.0"
+note = "Own CC BY-SA 4.0; created for Ink/Stitch."
+
+[glacial_tiny]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[heavenly]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[heavenly_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[hebrew_simple_rounded]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[hebrew_simple_rounded_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[initials_medium]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[inkstitch_masego]
+underlying = "OFL-1.1"
+note = "OFL text in LICENSE."
+
+[invercelia]
+underlying = "none"
+author = "Célia Imbert Sabater"
+credit = "Invercelia by Célia Imbert Sabater, CC BY-SA 4.0"
+note = "Own CC BY-SA 4.0; created for Ink/Stitch."
+
+[jacquard_12]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[jaquarda_bastarda_9]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[jersey_15]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[kum_tsoan_relief]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[kum_tsoan_tartan]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[learning_curve]
+underlying = "freeware"
+note = "Underlying freeware, no explicit right to modify and redistribute."
+
+[magnolia_bicolor]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[magnolia_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[magnolia_tamed]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[mam_script]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[manga_impact]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[marifenda]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[medium_font]
+underlying = "none"
+author = "Lex Neva"
+note = "Own OFL by Lex Neva; drawn for Ink/Stitch."
+
+[milli_marif_bold]
+underlying = "OFL-1.1"
+note = "OFL; author also agreed by email."
+
+[mimosa_large]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[mimosa_medium]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[monicha]
+underlying = "freeware"
+ink_stitch_only = true
+note = "Underlying free use, permission by email for Ink/Stitch."
+
+[montecarlo]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[neon]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[neon_blinking]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[nick_ainley]
+underlying = "freeware"
+note = "Underlying free use, permission by message for Ink/Stitch."
+
+[noble]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[pacificlo]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[pacificlo_tiny]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[paquerette]
+underlying = "CC0-1.0"
+author = "Françoise Lapierre Baillet"
+note = "Underlying Coronaviral stated public domain with the CC0 1.0 address."
+
+[pisankris]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[pixel10]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[precious]
+underlying = "GPL-3.0-or-later"
+ink_stitch_only = true
+note = "LICENSE says GPL 3 (font.json says OFL), permission given for the Ink/Stitch project, a no-resale clause: unclear."
+
+[roman_ags]
+underlying = "LPPL-1.3c"
+note = "Underlying Latin Modern under the GUST Font Licence (LPPL 1.3c): permits redistribution, not on the list."
+
+[sacramarif]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[small_font]
+underlying = "none"
+author = "Lex Neva"
+note = "Own OFL by Lex Neva; drawn for Ink/Stitch."
+
+[tieralphabet]
+underlying = "OFL-1.1"
+note = "OFL; emoji parts used with the author's explicit permission for OFL Ink/Stitch fonts."
+
+[tt_directors]
+underlying = "OFL-1.1"
+note = "Demo font stated OFL in LICENSE."
+
+[tt_masters]
+underlying = "OFL-1.1"
+note = "Demo font stated OFL in LICENSE."
+
+[venezia]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[venezia_small]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[violin_serif]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."
+
+[western_light]
+underlying = "OFL-1.1"
+note = "OFL derivative; licence text read; no Reserved Font Name in the catalogue name."

@@ -24,7 +24,7 @@ Curvyo's stitch font file plus an outline `.ttf` made from it, the font's `LICEN
 ## Sizes
 
 <!-- sizes:start -->
-- Fonts in the catalogue: 0
-- Total size of the font files: 0 bytes
-- Largest font: 0 bytes
+- Fonts in the catalogue: 88
+- Total size of the font files: 33061791 bytes
+- Largest font: 1746495 bytes
 <!-- sizes:end -->

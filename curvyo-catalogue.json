@@ -2,5 +2,2851 @@
   "catalogue_format": 1,
   "name": "Curvyo stitch fonts",
   "templates": [],
-  "fonts": []
+  "fonts": [
+    {
+      "path": "fonts/abecedaire",
+      "name": "Abécédaire AGS",
+      "author": "Françoise Lapierre Baillet",
+      "tags": [
+        "crossstitch",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": null,
+      "credit": "Abécédaire AGS by Françoise Lapierre Baillet, CC BY-SA 4.0",
+      "glyphs": 156,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 17780,
+      "ttf_sha256": "236c3558793dc39aab26f62e8186b99ce84c2694b0beb97401b22891b6c425c7",
+      "stitch_size": 115119,
+      "stitch_sha256": "36c1dcd54b2c5e935b7ed5f1609d712aeafdcbd1cd5f9e9b6633d03c7901da9d",
+      "specimen_sha256": "3482c62e8238fab9927696ff2f96f42c62f09e6a1f244824877efb09176eaee7",
+      "stitch_preview_sha256": "1bbe56eddd84d5c668270713df75d87c40aad97f3aca7b47b3a7b7c1ab64220c"
+    },
+    {
+      "path": "fonts/abecedaire_small",
+      "name": "Abécédaire AGS Small",
+      "author": "Françoise Lapierre Baillet",
+      "tags": [
+        "crossstitch",
+        "serif",
+        "tiny",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": null,
+      "credit": "Abécédaire AGS Small by Françoise Lapierre Baillet, CC BY-SA 4.0",
+      "glyphs": 156,
+      "scale_percent": [
+        45,
+        100
+      ],
+      "ttf_size": 17840,
+      "ttf_sha256": "f29d10abd3aa61dc768984dc3c57a66bbf7accf1d26d04e35ab7b517a871ab31",
+      "stitch_size": 128289,
+      "stitch_sha256": "6e9608b973773fa4b78c36cb73cac21463d4e54d0c47749e50aef32a6fa709fd",
+      "specimen_sha256": "0c28025e2cdf60f12bc9ebf003f4d83dbb5a9577c72e76f9e3287209517d2852",
+      "stitch_preview_sha256": "1bbe56eddd84d5c668270713df75d87c40aad97f3aca7b47b3a7b7c1ab64220c"
+    },
+    {
+      "path": "fonts/allegria20",
+      "name": "Allegria 20",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "running_stitch",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 169,
+      "scale_percent": [
+        50,
+        200
+      ],
+      "ttf_size": 70408,
+      "ttf_sha256": "bc1b38285f4f3b50e1151e5eb7817b437be1b4943dfb7a342faedd260a6d1195",
+      "stitch_size": 102302,
+      "stitch_sha256": "502426caa54ce478935de1e4e5d74e4130309c6d5af60f87eeca51c787867cd2",
+      "specimen_sha256": "09585b84f0bae948f7750c0b00f800d50b893a1cce36c1ed7e146400716aecda",
+      "stitch_preview_sha256": "1ca732c72ab080d73ad7f87e88358ced23cee68365c7eb3292b8b19273c27cc1"
+    },
+    {
+      "path": "fonts/allegria55",
+      "name": "Allegria 55",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "monogram",
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 170,
+      "scale_percent": [
+        40,
+        140
+      ],
+      "ttf_size": 71128,
+      "ttf_sha256": "2c2f2a18162229ec9245ae0cfcb869eafceb6502902a324408e5b235c117bc05",
+      "stitch_size": 291575,
+      "stitch_sha256": "ef8f689cdca2a47158161c78cc502a5ce309ea68b90ee14bb5bf1643c00ff288",
+      "specimen_sha256": "b896a41a7e8b9d5699422d8e3587913f721ae60a65636887b6636898ec09d669",
+      "stitch_preview_sha256": "572e8734c18a2684ff7a10cb7f15a5f48eeadcd3a07ed65e8d67ca40a97d7704"
+    },
+    {
+      "path": "fonts/ambigue",
+      "name": "Ambigüe",
+      "author": "",
+      "tags": [
+        "display",
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 158,
+      "scale_percent": [
+        50,
+        200
+      ],
+      "ttf_size": 87008,
+      "ttf_sha256": "2a8709773d359bd0417c3f87318c33b671855e60248c6ce1e6a3b7a8a2df42eb",
+      "stitch_size": 332088,
+      "stitch_sha256": "1a19b8763840ef681f4b79c29c69a61736d547c75de7aeee41b0524ef0c72b72",
+      "specimen_sha256": "8747ca39cb61fc000d130cfdcc9a7afc39994a74ea65b8499d5f74139f94c182",
+      "stitch_preview_sha256": "0c89172e286ceeaa244cf9ff859d2da9c213f300658bc544e89566183281a4b1"
+    },
+    {
+      "path": "fonts/amitaclo",
+      "name": "Amitaclo",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 115,
+      "scale_percent": [
+        80,
+        160
+      ],
+      "ttf_size": 63292,
+      "ttf_sha256": "30a724184e9d061c66c3a87eda91521b820d0a5935bdb48b8b0ec9378d4592b2",
+      "stitch_size": 256479,
+      "stitch_sha256": "91f4cd5c8220e42d8d8a0a5f732ac7910adfbf0877133b20e7965bb87df7e488",
+      "specimen_sha256": "54e9b16bb69b884e7affa508640e2340bb55f393d7603156164cf2a0dc431f9e",
+      "stitch_preview_sha256": "3ee575b614f5bd073a6650b80d805043c418fc7cf3c1272826598a98d9550667"
+    },
+    {
+      "path": "fonts/amitaclo_small",
+      "name": "Amitaclo small",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 115,
+      "scale_percent": [
+        20,
+        55
+      ],
+      "ttf_size": 63340,
+      "ttf_sha256": "cfbe012922f9a3df95a218f7cd031bc9206084905892471331540709a64b9709",
+      "stitch_size": 267795,
+      "stitch_sha256": "1304cb3c2eb76a6d83268c3e5e9fcff7a8f837f60e829db6074a36d63ee7297e",
+      "specimen_sha256": "ba19a985b11a2be7d0bc1f4c2e26085911531d77583058fc496ef759f8e7252a",
+      "stitch_preview_sha256": "a2ae92b3710cb4c9a2adb18591227739a96d9277b68483694a4903d937875cd8"
+    },
+    {
+      "path": "fonts/animals",
+      "name": "Animals Alphabet",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "display",
+        "monogram",
+        "multicolor",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 26,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 7324,
+      "ttf_sha256": "e74d2981bf2007b402aad87cfefbf3412c2f6bc2be0c379814a70b710efb18f3",
+      "stitch_size": 133536,
+      "stitch_sha256": "cf7fe1477c32e6ac713de43c5a2c0407bc731350f1f454bd3726c681ad1b1aaf",
+      "specimen_sha256": "78f5ee483c0b1fe2b97af351e351471ec03bf1d981912e83743deede7b4ecb00",
+      "stitch_preview_sha256": "ede4efd1c34d54f2e0998ac944b17dc0499e554d98ccb58f1b615d27c34af6f7"
+    },
+    {
+      "path": "fonts/animaux",
+      "name": "Alphabet des animaux",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "display",
+        "monogram",
+        "multicolor",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 26,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 7868,
+      "ttf_sha256": "44b04cffe3d1f99256fd6e64a372df1832c7e3f752e4a4fb4df7dcf2fa8319a2",
+      "stitch_size": 124092,
+      "stitch_sha256": "8d10ec213f0bcfedee21f68b23d78f2011255a93cea5bc9398d13af7f1c826a6",
+      "specimen_sha256": "f2beca528e93ef5fb752aaeaeb0ae602a009adc4265f3341bf6705612d0417b9",
+      "stitch_preview_sha256": "4384a7ef2648283f8decdd6227880b9318b83f65862eb204947c7fcc94149dfe"
+    },
+    {
+      "path": "fonts/apesplit",
+      "name": "Apesplit",
+      "author": "",
+      "tags": [
+        "monogram",
+        "multicolor",
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 26,
+      "scale_percent": [
+        70,
+        110
+      ],
+      "ttf_size": 14240,
+      "ttf_sha256": "ccbb24f247b5f51281592a91e899e9932e820bdfcd58ee18261bb1d8c2259d19",
+      "stitch_size": 260749,
+      "stitch_sha256": "9882ae034ba672f63d97f21d72cf3aa709409786f2b9d635f9f467d72620e7af",
+      "specimen_sha256": "5745cfcc55dd3198edc3a864a76e549ac89efe0039f9d29e044b1043dff56a95",
+      "stitch_preview_sha256": "fea1c38dc3bd7f8e194d3f960c6ba3c9fdf5d81e7e0913f16f19deede6da97b2"
+    },
+    {
+      "path": "fonts/apex_lake",
+      "name": "Apex Lake",
+      "author": "Françoise Lapierre Baillet",
+      "tags": [
+        "display",
+        "monogram",
+        "multicolor",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "LicenseRef-public-domain",
+        "name": "Public domain",
+        "url": ""
+      },
+      "credit": "Apex Lake adapted by Françoise Lapierre Baillet from JLH Fonts Apex Lake (public domain), CC BY-SA 4.0",
+      "glyphs": 38,
+      "scale_percent": [
+        80,
+        130
+      ],
+      "ttf_size": 184660,
+      "ttf_sha256": "62e72fd3a7763a16c842415d0823737bf61894455e2b7dcc61a0228ff5472741",
+      "stitch_size": 596197,
+      "stitch_sha256": "641b29a5349ba9fd568961a9e8c802757af23cd49a88e5a793f52d77f45a037d",
+      "specimen_sha256": "2d7b85a85674e6859943d01bd0a4e25c913593c2c297f0a57c170b87cb4b9beb",
+      "stitch_preview_sha256": "71d06d945be9a63d4ca180d6bc61666c045fdd1fd4beba6b714549c53b923e2d"
+    },
+    {
+      "path": "fonts/art_nouveau",
+      "name": "Art Nouveau",
+      "author": "",
+      "tags": [
+        "satin",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 211,
+      "scale_percent": [
+        80,
+        150
+      ],
+      "ttf_size": 99948,
+      "ttf_sha256": "6bd37b533fa97e5ddd4c55b914b3655a0b93f46a1f7f1e1a4f6f50b314011fe2",
+      "stitch_size": 371800,
+      "stitch_sha256": "d99ea767acbfc0cebceacfe90ac83ed512ee76cf7ad30eae85e566dac7aed690",
+      "specimen_sha256": "2fad0a2b5e6730d04b16b9824c35b181ab1267cddfe0d58a023b7fdec1c09fbe",
+      "stitch_preview_sha256": "d83d409512ef599e81dab706656684fe6059aa584b9505fd2668e56ccff37888"
+    },
+    {
+      "path": "fonts/auberge_marif",
+      "name": "Auberge Marif",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "latin",
+        "satin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 134,
+      "scale_percent": [
+        60,
+        140
+      ],
+      "ttf_size": 52716,
+      "ttf_sha256": "72ae4ffd30e92a692b7c1d12134075feb138ee19e5202164c2c44fe16aea8139",
+      "stitch_size": 296009,
+      "stitch_sha256": "3daa6132e1ea022abfa776470cf7869be275889e1513e5ec38643735ffb3b86c",
+      "specimen_sha256": "2ea75c8166fd444759450ba05fedaca4dfa705d15cd372bc1041de69f460d823",
+      "stitch_preview_sha256": "6b2a15322cf55b8379c2597b845122b9e48ae2bea6f7781aa3b97a17082960e6"
+    },
+    {
+      "path": "fonts/auberge_small",
+      "name": "Auberge Small",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 134,
+      "scale_percent": [
+        20,
+        55
+      ],
+      "ttf_size": 52716,
+      "ttf_sha256": "2132c95a012460d2059ed485c0c79e260d6426a7bbda15332feb571bd98dc508",
+      "stitch_size": 258479,
+      "stitch_sha256": "f9e5f796bb1ef73bd79bcd4cf7e746ac1f28d512ddecb8c367301d95ade54fbe",
+      "specimen_sha256": "66965b8270ec3dac991f600f9deb6cc139f759a99fa16c4212db9fc4037b3b10",
+      "stitch_preview_sha256": "d547efbbe9f3da700730fcc2fee5df21401fbf68db9e1b0598f424b096ffe1ef"
+    },
+    {
+      "path": "fonts/barstitch_bold",
+      "name": "Barstitch Bold",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 157,
+      "scale_percent": [
+        50,
+        130
+      ],
+      "ttf_size": 68788,
+      "ttf_sha256": "31eb3b6915c8f63dda025e133a1de0c73123bf4fac20346aa5664f549a57a097",
+      "stitch_size": 211674,
+      "stitch_sha256": "549e50fd4db5ad3fd55aad7a5d607e51710a996979d5c72c8a530382cc91503f",
+      "specimen_sha256": "d4e1704c137d7e9c04bb4ee5c174edf4c0df6cdf5c56de06f920f491579b2448",
+      "stitch_preview_sha256": "d65c2cd0a3647021de507e6a84fd1032b35f4561c01c1242a8667931cd6d73ac"
+    },
+    {
+      "path": "fonts/barstitch_cloudy",
+      "name": "Barstitch cloudy",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "multicolor",
+        "sans_serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 157,
+      "scale_percent": [
+        40,
+        150
+      ],
+      "ttf_size": 87784,
+      "ttf_sha256": "acd0056857c3c2afadb819a1c611052c4c6588aa4092fb624c819099e8619517",
+      "stitch_size": 349596,
+      "stitch_sha256": "329373cb7b2afc777211aeffd9524621d894fdd92315f822f08daac87b6706c0",
+      "specimen_sha256": "79d2b3924985fc22b49b6d58fa68539a978d2c4c216fd1fa324580df71f78282",
+      "stitch_preview_sha256": "937a754dd97e9b563ae99d6aeb234671c84d39339bcaf4e83627af96f15f636e"
+    },
+    {
+      "path": "fonts/barstitch_crosses",
+      "name": "Barstitch cloudy crosses",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "display",
+        "monogram",
+        "multicolor",
+        "sans_serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 157,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 39616,
+      "ttf_sha256": "a69b636441b53a4d2e649732687211aadee35e11d5993bee8c8bba3a9ee15d23",
+      "stitch_size": 314518,
+      "stitch_sha256": "a30de0b94086b7abf64f72ab2e1e45eb1f33180e99b207425a57393f884cb2f6",
+      "specimen_sha256": "659c04082a3035e2f12a7c77789e9f47474afc385f035f2d24f0337f77da74b0",
+      "stitch_preview_sha256": "c56b2f527839dc9e9122f6b01e040cae84196d8e318ffb8d8df2c087c535f9b1"
+    },
+    {
+      "path": "fonts/barstitch_regular",
+      "name": "Barstitch regular",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 160,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 45028,
+      "ttf_sha256": "5520f7e132684fdfdbbffff2d1b634304e943776fd5c32b7dc4092a5aab42840",
+      "stitch_size": 223404,
+      "stitch_sha256": "7ba8bee61ea7e3a07493ca4efe790d997a865453ec3dd462ae1ade8901329c5f",
+      "specimen_sha256": "9c03b5098068bc77f8f7d19d8eeada040e58f0e7ccac1d852c3f36c1e9926e51",
+      "stitch_preview_sha256": "40e4acd2247f4ce75e9000a55f4baa06735768357727008a4ad3ed13a5eabb66"
+    },
+    {
+      "path": "fonts/barstitch_textured",
+      "name": "Barstitch textured",
+      "author": "",
+      "tags": [
+        "multicolor",
+        "sans_serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 157,
+      "scale_percent": [
+        70,
+        200
+      ],
+      "ttf_size": 63036,
+      "ttf_sha256": "50106bd8509c95203294c2512b4174293d956d528b3b575ebf5046be36e3ac48",
+      "stitch_size": 541596,
+      "stitch_sha256": "623cbd9959919cdbeb1a383045537fbc9180860be546a5f742382d41c7397603",
+      "specimen_sha256": "043aabffd1a92e77fee4d574e52b7ffa9e6b43655103facd2e0b49d923b44954",
+      "stitch_preview_sha256": "5f08e42cb989d3608cbc3de3cb87e04d22b08f9e5e2b7d2d3e0513c34bd43779"
+    },
+    {
+      "path": "fonts/braille",
+      "name": "BrailleCC",
+      "author": "Chantal Clot-Grangeat",
+      "tags": [],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": null,
+      "credit": "BrailleCC by Chantal Clot-Grangeat and Marie-Françoise Bris, CC BY-SA 4.0",
+      "glyphs": 334,
+      "scale_percent": [
+        100,
+        300
+      ],
+      "ttf_size": 124536,
+      "ttf_sha256": "a16c76dd0865a619f1e63f9a8e7ac4dd88a35f5d43a26c9a1625e654074228a7",
+      "stitch_size": 61447,
+      "stitch_sha256": "db0145142a6241624384a768dd5924776e3f33936755d9d01ccfbf9b52daac0d",
+      "specimen_sha256": "5b3e84fb012ce2e715c5d1561501a1501f1165bfab15af0c7a6d769e77a51738",
+      "stitch_preview_sha256": "ba8ea4d4e9d71b77280c8fa36bf566787a8564a17b015fa87dc95d2c0ec6cdc2"
+    },
+    {
+      "path": "fonts/caffeine_tiny",
+      "name": "Caffeine tiny",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 118,
+      "scale_percent": [
+        25,
+        55
+      ],
+      "ttf_size": 47684,
+      "ttf_sha256": "e21c0ede790b261b46ac80269e49ee8c96e62b9cf969accee1a97e7e7a0f5d23",
+      "stitch_size": 288107,
+      "stitch_sha256": "772cf83c55022415f5e479edd32e1769154dc58134dca2c28e855cb7b30c6dec",
+      "specimen_sha256": "2d935a9a440549c3521def1014ae246d6b39cabc5c20d47e6fc342bcde66479b",
+      "stitch_preview_sha256": "ef3ea216fa1ce39054e9a21a95eaa1627011518bb17aad49838cc655d089bdd5"
+    },
+    {
+      "path": "fonts/cats",
+      "name": "Cats",
+      "author": "",
+      "tags": [
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "CC0-1.0",
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "credit": null,
+      "glyphs": 115,
+      "scale_percent": [
+        70,
+        150
+      ],
+      "ttf_size": 85552,
+      "ttf_sha256": "88206a7336beb9fcc10a20798bee7529e602b1f4b172c98cdd4e49c76c37f565",
+      "stitch_size": 255498,
+      "stitch_sha256": "9d6089d639ce9396576576dcd8cc6e43eb9a047e0e3edfaea05e696bf7c64a87",
+      "specimen_sha256": "ebc0bbafcc90d63eb77ec89ae29bac37098397ca01024433ef89388f492f3d1c",
+      "stitch_preview_sha256": "b1b030748f90a7cfc868ca50f0d8552bc3babeb1b16142b952046bd018d63170"
+    },
+    {
+      "path": "fonts/chicken_little",
+      "name": "Chicken Little KOR",
+      "author": "",
+      "tags": [
+        "display",
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 138,
+      "scale_percent": [
+        50,
+        200
+      ],
+      "ttf_size": 83396,
+      "ttf_sha256": "a94bb55c7b8657603139519e513966dc12e1f7f10172b9247ff341fa22382d79",
+      "stitch_size": 309580,
+      "stitch_sha256": "6a58d8d16a1ddaafabfa01ba651492363235e0b3393a3cd710acee9b954df099",
+      "specimen_sha256": "2b3dc9340a309a5b35f2756fb819626a0d2752b2ba526c8f6ac02f1a525e78f1",
+      "stitch_preview_sha256": "5e07597037452c65131642d4fb7ee09798bb6893a6e2be1f6d156b9538fae8ee"
+    },
+    {
+      "path": "fonts/chicken_little_small",
+      "name": "Chicken Little KOR Small",
+      "author": "",
+      "tags": [
+        "serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 138,
+      "scale_percent": [
+        25,
+        45
+      ],
+      "ttf_size": 83444,
+      "ttf_sha256": "754a348217fbbbabd4996a1d49bd45ca8d89b194299f2f0c72289c7942b53678",
+      "stitch_size": 331661,
+      "stitch_sha256": "3ce8e7b26eaf1228fe6884198833993db2e841205ffa0471c6f33f860a2e0230",
+      "specimen_sha256": "6abb7663b8548c405a7fcee6b730bfa96c040d7da381837f717fed7b31988370",
+      "stitch_preview_sha256": "167899df87a262ea391a1b2e7cccb9c5658448db2783bbebc8f833973717540a"
+    },
+    {
+      "path": "fonts/chicken_scratch",
+      "name": "Chicken Scratch",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 102,
+      "scale_percent": [
+        80,
+        120
+      ],
+      "ttf_size": 28988,
+      "ttf_sha256": "2621c1671f76d576bdcf2f03566fa489af5d4eba7f5b61c40be97859866a82f0",
+      "stitch_size": 143526,
+      "stitch_sha256": "02ab16780bf741717c1300c3c614c3d748353b4f43e042a7672b5e986a3fa9ff",
+      "specimen_sha256": "bc2af1f1b7635e5a0a37b3ab0cb895d00733baa27fb0c4a8b90f58807cc39ed0",
+      "stitch_preview_sha256": "1093d8dce1ae874f62c2cb696e0f0891e9769efd889bf55f09e3ee3c196c14f3"
+    },
+    {
+      "path": "fonts/chopin",
+      "name": "Chopin Script",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "handwriting",
+        "italic",
+        "monogram",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "LicenseRef-public-domain",
+        "name": "Public domain",
+        "url": ""
+      },
+      "credit": "Chopin Script adapted by Célia Imbert Sabater from Chopin Script by Claude Pelletier (Diogène, public domain), CC BY-SA 4.0",
+      "glyphs": 116,
+      "scale_percent": [
+        80,
+        120
+      ],
+      "ttf_size": 80304,
+      "ttf_sha256": "23633a6e4ecce92b4e44197bcdad1ee1bb6719fabfb24ebe7ff5b0503d590857",
+      "stitch_size": 239307,
+      "stitch_sha256": "13266e1fc969b36654f6d92be8b475b1a0c38e7ad716a9dedb9017c3cef43220",
+      "specimen_sha256": "0bd7caad0b4f9cef9ff6991f2a748be622feec5db1c451de019450b1f904c874",
+      "stitch_preview_sha256": "da5689ba5dc7bfbc827ff631b7efdba05033539721eb09d699155410d8042389"
+    },
+    {
+      "path": "fonts/circular_3letters_monogram",
+      "name": "Circular 3 Letters Monogram",
+      "author": "Ink/Stitch contributors",
+      "tags": [
+        "monogram",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": null,
+      "credit": "Circular 3 Letters Monogram, created for Ink/Stitch (author not named upstream), CC BY-SA 4.0",
+      "glyphs": 91,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 49012,
+      "ttf_sha256": "f40c21df507f08df53a5f7a326573156ad98fcdc6dad659389cb5343423f0c31",
+      "stitch_size": 190248,
+      "stitch_sha256": "c9c532d593f3290346e6c4610249900e1932c5c01f469bb9e2b7eb1035950002",
+      "specimen_sha256": "443b91fafff2fb40eeb29099e4997708f658d1c9343bb6f2c1ef6d872722a623",
+      "stitch_preview_sha256": "e159c0f3b1c1c31d47c4a8d8bd33c59b087dce29ce16f866ac0153524a657ec2"
+    },
+    {
+      "path": "fonts/colorful",
+      "name": "Colorful",
+      "author": "",
+      "tags": [
+        "display",
+        "multicolor",
+        "tartan",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 127,
+      "scale_percent": [
+        70,
+        200
+      ],
+      "ttf_size": 53444,
+      "ttf_sha256": "edb81c5317aec5f448197e5728a26892f8f8f80837eb8325706f8036bdfbf6fa",
+      "stitch_size": 567751,
+      "stitch_sha256": "a93c7e5f9ac7055f9ede8d01addc28ea7af137398f34e4f002aa055f5cdfea4d",
+      "specimen_sha256": "2aec9be7978325160194264ecf31a694ca7e1c89da9780284f2311a0463ca5bf",
+      "stitch_preview_sha256": "97c6e460218d0e0d8036603f279152e0af69542be0961982228d495b3ec5f981"
+    },
+    {
+      "path": "fonts/cooper_marif",
+      "name": "CooperMarif",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "sans_serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 121,
+      "scale_percent": [
+        50,
+        300
+      ],
+      "ttf_size": 63832,
+      "ttf_sha256": "402553f18abf24e5e5b1bd439e68b9ceaa25e559c3f52b956d6b27b465656285",
+      "stitch_size": 1072951,
+      "stitch_sha256": "d6a460a3384298bb9b437f09b065fa404bacf6f630ee82086f5629e421537915",
+      "specimen_sha256": "c63cf5975aa4aba5f9a65c7a1f67f86960dcba7a9cf936d868d0e3f64dea9d12",
+      "stitch_preview_sha256": "c3ceed6d8c4b9c0df4903f1ef40aebef2f5381bd4087c8e5b597dae21f9d16ac"
+    },
+    {
+      "path": "fonts/cyrillic",
+      "name": "Кирилиця",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "cyrillic",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 468,
+      "scale_percent": [
+        30,
+        110
+      ],
+      "ttf_size": 118452,
+      "ttf_sha256": "ce36e3ad6fd7d0ff70a461c5fcd208d9fffe7293745007e641dfaba889e0a04c",
+      "stitch_size": 584589,
+      "stitch_sha256": "ef943f801819ffc8df6e14b32400701aa96d45b3b3ade96f2d8d0bf7072b8075",
+      "specimen_sha256": "c7af72082110ae23eab38f7d482419923ba39eaaea5dc6c947b3f7f0f5892f1f",
+      "stitch_preview_sha256": "f89a5cab529897c5dddc98f89d90f2cb48e5ebf6c1759aaa3f3e57abcc812904"
+    },
+    {
+      "path": "fonts/decadent_flowers_monogram",
+      "name": "Decadent Flowers Monogram",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "multicolor",
+        "running_stitch",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 26,
+      "scale_percent": [
+        80,
+        200
+      ],
+      "ttf_size": 38292,
+      "ttf_sha256": "48c316d053ed434f951b1e591db7ea57af25f12375f027bc9f0bc8d0d6df0287",
+      "stitch_size": 1708203,
+      "stitch_sha256": "213e0974474c956cd1e1673e91a6789df98cad298e648122cbade943cd8e9174",
+      "specimen_sha256": "b380aac5a3ca7b87d1e01dbbd653ed82543bc47b355a2ea946a0d49e3387b2ad",
+      "stitch_preview_sha256": "6feba3524696d2aa4acf51cc28c96834b6fa3fab1cd9b10f3e1451cde367488f"
+    },
+    {
+      "path": "fonts/dejavufont",
+      "name": "Dejavu Serif",
+      "author": "@Augusa",
+      "tags": [
+        "serif",
+        "latin",
+        "satin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "Bitstream-Vera",
+        "name": "Bitstream Vera Font License",
+        "url": "https://spdx.org/licenses/Bitstream-Vera.html"
+      },
+      "credit": "DejaVu Serif Condensed (c) Bitstream, Inc. and the DejaVu authors, adapted by @Augusa, CC BY-SA 4.0",
+      "glyphs": 97,
+      "scale_percent": [
+        80,
+        150
+      ],
+      "ttf_size": 32000,
+      "ttf_sha256": "2443da70ccbf6e805738412fb382d758d5fd8d04764e5f17dba7e35974d5d807",
+      "stitch_size": 503550,
+      "stitch_sha256": "5227fd12ad7d095da92887b92adede56e854b2cb34db45758c462a4c23749249",
+      "specimen_sha256": "413998e8d292241df5a4e7351ed9a54d2372586101b342af64967b365ff08553",
+      "stitch_preview_sha256": "800a4627055ade43384b5f003c5a3a88dad6df40052e4ce2c1d2811e1a1c4e8b"
+    },
+    {
+      "path": "fonts/digory_doodles_bean",
+      "name": "Digory Doodles Bean",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 101,
+      "scale_percent": [
+        100,
+        200
+      ],
+      "ttf_size": 53584,
+      "ttf_sha256": "6c29b2eaaa6510411aa857791618c63bb567831acb3037b5eb874fcb514d6c9f",
+      "stitch_size": 136302,
+      "stitch_sha256": "97822a768a63256464f8b7bb9dbb05c8f7edee14d0b017f9e07f335b700c0efe",
+      "specimen_sha256": "2cf49e8e185787a50bfb70160be2673d24a46e79381a798ec6ea417a51522161",
+      "stitch_preview_sha256": "b31423ba6cc6ef53f84b2a99e5ea9ce2fe959cdc5a6281ff6539d095a738e73a"
+    },
+    {
+      "path": "fonts/egyptian",
+      "name": "Egyptian",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "cyrillic",
+        "greek",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 887,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 82316,
+      "ttf_sha256": "3312a1dd6ea308313068b64167ccaa028412f145e68969f3ff2f4c937a16fdd0",
+      "stitch_size": 119372,
+      "stitch_sha256": "ae096fa5061572bfbd3a281f29a4bdea082339b4cc0aeb04ce50f1ba92b8a5c1",
+      "specimen_sha256": "368f0541891606aec731b31e103768dc6ebe0f82a1df670b320abd548e1334de",
+      "stitch_preview_sha256": "f9c78a5fef78a882b624bbe38d2a63338cdb44a14b3dadf740f65daa5cf1d1d8"
+    },
+    {
+      "path": "fonts/egyptian_small",
+      "name": "Egyptian Small",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "cyrillic",
+        "greek",
+        "latin",
+        "tiny"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 887,
+      "scale_percent": [
+        45,
+        100
+      ],
+      "ttf_size": 82364,
+      "ttf_sha256": "fd9347d03455c7fd65367949e3edccfecbc4fc067032a52911faa2adb1f9b067",
+      "stitch_size": 158827,
+      "stitch_sha256": "1eb5d78af3c7c67313077aab679210353506998c8373b2ade00752247d8e1a6a",
+      "specimen_sha256": "8d7af9d3c78b8d87dd4612b11bda7b8bdf45109729b3a8e6a5eae4c94f2296fd",
+      "stitch_preview_sha256": "f9c78a5fef78a882b624bbe38d2a63338cdb44a14b3dadf740f65daa5cf1d1d8"
+    },
+    {
+      "path": "fonts/ellenika",
+      "name": "Ελληνικά — Greek satin font",
+      "author": "",
+      "tags": [
+        "greek",
+        "serif",
+        "satin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 115,
+      "scale_percent": [
+        80,
+        150
+      ],
+      "ttf_size": 38404,
+      "ttf_sha256": "acf1cabb8c2b2d48b74b82cf41c734f7a8c30ef8dd3cc863968fbafd6cc26cef",
+      "stitch_size": 360793,
+      "stitch_sha256": "b4285a7997beedf64834698d79578f427c86acf1e9f87a252247b5a82383251d",
+      "specimen_sha256": "69dadb00e8d95fd6e2e8279eed20790c4459daa814b4a4cb0fe6182b77d6ae1a",
+      "stitch_preview_sha256": "524945abdd6893f07aa8add419c87671cb9047868fee6dd3bdaa77c955b79a1f"
+    },
+    {
+      "path": "fonts/eloquent",
+      "name": "Eloquent",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "handwriting",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 150,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 45996,
+      "ttf_sha256": "989d05fe507ff959f22b61c50959a7703992c2989f18cceb94cade8d778b859b",
+      "stitch_size": 182191,
+      "stitch_sha256": "2037b887d8846cd931b56d508d43dfb63aa1970c724b50d60178c9ac34591e6f",
+      "specimen_sha256": "09e32e70b7a355b25734b8426c5773ef146fc0c7180087828f4bcf4b3889fc7a",
+      "stitch_preview_sha256": "681f2af4f18e8a80e75e11cc0b02c843e6e8ea3beee107f7b1733ed710ad5d25"
+    },
+    {
+      "path": "fonts/eloquent_small",
+      "name": "Eloquent Small",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "handwriting",
+        "tiny",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 150,
+      "scale_percent": [
+        45,
+        100
+      ],
+      "ttf_size": 46044,
+      "ttf_sha256": "8e6dc776946486d8a37b99c9df92e83fbfc3357797a334008c597f88b6cac93b",
+      "stitch_size": 197084,
+      "stitch_sha256": "04a8fb7f1dc5a647f646722e69d43b7fa214e3331d88815bb165a15328664590",
+      "specimen_sha256": "4e6fbf89cfcfd553e487b45aacc774f119549863848ddf2b2a79ec199687a691",
+      "stitch_preview_sha256": "681f2af4f18e8a80e75e11cc0b02c843e6e8ea3beee107f7b1733ed710ad5d25"
+    },
+    {
+      "path": "fonts/emilio_20",
+      "name": "Emilio 20",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "display",
+        "monogram",
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        70,
+        140
+      ],
+      "ttf_size": 13940,
+      "ttf_sha256": "e7f1a9578cd1418f2bfdfb9a96d83fbac7d984e5310d1a9b9e3cba684a725a00",
+      "stitch_size": 86247,
+      "stitch_sha256": "71bcc6870d6a9748ee3a5857f24a8bf206f4fd1590ce1e67058b96d074706354",
+      "specimen_sha256": "d839aded56061b9dbe970bf9a658d4de5c8512fbc1cb57a67cfed10fbc3ed5a7",
+      "stitch_preview_sha256": "8eb5bd1a7ef0bd5df122947ffbc8cab3e012f0bef8577a55c9f2fd99de3920eb"
+    },
+    {
+      "path": "fonts/emilio_20_applique",
+      "name": "EMILIO_20_Applique",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "applique",
+        "display",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        100,
+        150
+      ],
+      "ttf_size": 15960,
+      "ttf_sha256": "696a54de0a3d08e49624f4927cca6f81af1819f09d55506d43622222f13549cf",
+      "stitch_size": 355422,
+      "stitch_sha256": "1fc9d942c40fe21f95a1622dee281143534e923d5a9538288ea3235b44858930",
+      "specimen_sha256": "743c402b41c269e64e631f2646032a46b85e8d268d31073fb2d0c3c3cda78986",
+      "stitch_preview_sha256": "6d0c728d7f4b70835be2c8a44f75e9994dc4c739cbe99ccb6b55a10222a3541d"
+    },
+    {
+      "path": "fonts/emilio_20_bold",
+      "name": "EMILIO_20_Bold",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "display",
+        "monogram",
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        100,
+        150
+      ],
+      "ttf_size": 16260,
+      "ttf_sha256": "aba6260fa2bd09e12354bd83a2abae305848801bc9b361bcf35477f84e4b9353",
+      "stitch_size": 354393,
+      "stitch_sha256": "16ee352278b342e1b92b74ea45bb6e82a457813ce067dcb9c79d18df8a7fa4c3",
+      "specimen_sha256": "012a3c3eca6c9ba1e9841c2f8568e92d6b4acf1ca6e0af41224671a6878490d8",
+      "stitch_preview_sha256": "f7c9683a82a82512998e248ed2cc66e519a667edf7f2ddf969f69f2fcc0ba3c8"
+    },
+    {
+      "path": "fonts/emilio_20_simple",
+      "name": "Emilio 20 Simple",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "display",
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        50,
+        140
+      ],
+      "ttf_size": 9656,
+      "ttf_sha256": "3dd115f996f7a82392f7b187f7decfa4754dff651f8de1bde02951deb39272ef",
+      "stitch_size": 47481,
+      "stitch_sha256": "f0d63f79de9fc11e199552c4915eda6fe6c9f1c0cfee2a20a24520a216b9c948",
+      "specimen_sha256": "ebbea199db83bb124a1b917ab40fbb3165bfa08a749c9cc11b7ea65ce0720e99",
+      "stitch_preview_sha256": "e02779bad51d5e1ead64d1781135ff3ef896399a93db617b510962f8bc6bd07b"
+    },
+    {
+      "path": "fonts/emilio_20_simple_small",
+      "name": "Emilio 20 Simple Small",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        15,
+        40
+      ],
+      "ttf_size": 9700,
+      "ttf_sha256": "4c5ea468eee71f9417797eff0e75058a941592e0f50e55ceebd45c94026cb3d7",
+      "stitch_size": 81325,
+      "stitch_sha256": "5fb1bc2a692b7b54995b0b234f3e382d2f18283e45e978a02a3c51095c11eb62",
+      "specimen_sha256": "b9e61d70640c6121b214c34d8e444e6b4db3a4b54d6b4363728cfd42e9175013",
+      "stitch_preview_sha256": "919f0e0a4c7180ce4e0f890744703107b4687ece62402efc7496ba6260f37d69"
+    },
+    {
+      "path": "fonts/emilio_20_tartan",
+      "name": "EMILIO_20_Tartan",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "display",
+        "monogram",
+        "multicolor",
+        "serif",
+        "tartan",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        65,
+        150
+      ],
+      "ttf_size": 9496,
+      "ttf_sha256": "3fc91324324777959a62ed40ab0e3dccd78da2a8fe0b8392f88e1033f63b58dd",
+      "stitch_size": 155140,
+      "stitch_sha256": "126b8c506ead557cc831d0515323a79135dbf409c94ad2d123b189f173cc589c",
+      "specimen_sha256": "5b8ce9e02795afab63f550f47f803d4b7b9c72cafd0a62477c2197e5a68ad235",
+      "stitch_preview_sha256": "57a7bd5f00765dc22cbcd5cfa481bf5fe6466116de6803fd3d24bc765e99eaf6"
+    },
+    {
+      "path": "fonts/emilio_20_tricolore",
+      "name": "EMILIO 20 TRICOLORE",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "display",
+        "monogram",
+        "satin",
+        "multicolor",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "credit": "Emilio 20 by Adien Gunarta, adapted by Célia Imbert Sabater (frame removed by Karen Cravens where noted), CC BY-SA 4.0",
+      "glyphs": 36,
+      "scale_percent": [
+        90,
+        120
+      ],
+      "ttf_size": 4932,
+      "ttf_sha256": "b39daa234d346201c704fa475400700b7248714d4e4b5fb737e5fbd282c3de34",
+      "stitch_size": 198915,
+      "stitch_sha256": "2740a40a607ea8ce12cecccbef7559425a51e7b973633721be793069864a837c",
+      "specimen_sha256": "d09724c302c9a1a6132f128b617a87070f0a318c394f7959adb360ef806ca7b5",
+      "stitch_preview_sha256": "9cf40bcff8bd37ba446658c5656c18c3d2c51713874cedc6c949596d0f0a614f"
+    },
+    {
+      "path": "fonts/excalibur_small",
+      "name": "Excalibur small",
+      "author": "Corinne Renaud",
+      "tags": [
+        "sans_serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "LicenseRef-public-domain",
+        "name": "Public domain",
+        "url": ""
+      },
+      "underlying_licence": {
+        "spdx": "LicenseRef-public-domain",
+        "name": "Public domain",
+        "url": ""
+      },
+      "credit": null,
+      "glyphs": 144,
+      "scale_percent": [
+        25,
+        50
+      ],
+      "ttf_size": 140640,
+      "ttf_sha256": "e54804ece096dcc7daa09ef4f34c69a84f893c6718c39c941f0fb853f9c30e96",
+      "stitch_size": 348115,
+      "stitch_sha256": "e16b15980d63717bd621fd5bb6b6c2ffa8fe9086a0c0d71aff14d157550e0109",
+      "specimen_sha256": "2f214d5097546681a7df7cd41c8dea42f7c74b86cda6ac06ca9cb0a974040c0e",
+      "stitch_preview_sha256": "65452a91273231fe26d5c1a6bb98821517de9b3d36baeeaca85593df4fb01dd6"
+    },
+    {
+      "path": "fonts/gingo200",
+      "name": "gingo200",
+      "author": "Sorm Prak",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": null,
+      "credit": "gingo200 by Sorm Prak, CC BY-SA 4.0",
+      "glyphs": 158,
+      "scale_percent": [
+        80,
+        150
+      ],
+      "ttf_size": 93848,
+      "ttf_sha256": "18acc44e1c7a8833faa4255d75249ad2c532765e43ddb69d63506b05d180e5ad",
+      "stitch_size": 163766,
+      "stitch_sha256": "48832a22292dd72e223f75857d03192b7b361ec90cc00aca81e4578f1b54ce38",
+      "specimen_sha256": "530dffebcd2e2f0bb73131209e46006c4cd6e5786dfc4f9f620f5fd486cb0d1d",
+      "stitch_preview_sha256": "60ebae6ca81141279e8f2fece8819b3e75069870e8d46c0335f56e20febb6637"
+    },
+    {
+      "path": "fonts/glacial_tiny",
+      "name": "Glacial Tiny 60 AGS",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 160,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 40660,
+      "ttf_sha256": "346bfdf04c316a256b5e912aa068abb4c9a4284cb2f310f8f870176009958d32",
+      "stitch_size": 281279,
+      "stitch_sha256": "c8bce4d21db7499b6fdff94160e5485580047dd2a23ee926a6f9932620053a15",
+      "specimen_sha256": "99ffe6d8e8b60eb0270f45654535c87d965a378b5fc2fa9e0aa638552b10ff11",
+      "stitch_preview_sha256": "dd437134337b7e6faa89b1a573c2225121aa5fe697369262528f9ae3bb0da9da"
+    },
+    {
+      "path": "fonts/heavenly",
+      "name": "Heavenly",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "handwriting",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 149,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 38508,
+      "ttf_sha256": "67548946e89d5653cbd0645a01c3975c8ced68295a1e31b9a87764c179d2dcfb",
+      "stitch_size": 198158,
+      "stitch_sha256": "0073393609606fbed38274e200ea2d5e139d03f61feccde58ae8571a9f10131d",
+      "specimen_sha256": "b77ad965e28cbd923575ce5ba2da47d85ad7d0c04cdb3d672633af2584843234",
+      "stitch_preview_sha256": "de2620f304687a41fea763c3898ce1df505ab67b1f7b79c38ce0e31981876ca8"
+    },
+    {
+      "path": "fonts/heavenly_small",
+      "name": "Heavenly Small",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "handwriting",
+        "tiny",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 149,
+      "scale_percent": [
+        45,
+        100
+      ],
+      "ttf_size": 38556,
+      "ttf_sha256": "f55abe0f8f6520674decfc434bb2af8f3785b141729f220054949face71953eb",
+      "stitch_size": 218344,
+      "stitch_sha256": "4add1f8d774ce415d0ae82cb0dda41719b5cfed562da5f56b8821b11e54b66d7",
+      "specimen_sha256": "2b821ae51e6a62141a714db926890736e75d36c27021e87034135c8c7eca7d4a",
+      "stitch_preview_sha256": "de2620f304687a41fea763c3898ce1df505ab67b1f7b79c38ce0e31981876ca8"
+    },
+    {
+      "path": "fonts/hebrew_simple_rounded",
+      "name": "פשוט מעוגל",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "hebrew"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 27,
+      "scale_percent": [
+        35,
+        150
+      ],
+      "ttf_size": 8256,
+      "ttf_sha256": "bf0ba4d45945138e58927c4a94414efbfb6711e981b935ff4dff9f38658a4030",
+      "stitch_size": 134850,
+      "stitch_sha256": "0f18ad79376759d32af27b65c3630df1beee9eaafcf70f82ae4aa009e7703af8",
+      "specimen_sha256": "ef9d7af48344f67836e7483fc6d92461c82e3b48a5bee5b2c5a5093de7ed7346",
+      "stitch_preview_sha256": "47f7fbea023863834fe5787f7bcb71044021805ddc97bde11b89e780868f0143"
+    },
+    {
+      "path": "fonts/hebrew_simple_rounded_small",
+      "name": "פשוט מעוגל Small",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "tiny",
+        "satin",
+        "hebrew"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 27,
+      "scale_percent": [
+        15,
+        30
+      ],
+      "ttf_size": 8356,
+      "ttf_sha256": "45f4443f346de282d9d8e1a4b9034d734b2c4058e9ed2cd98068ef2948710893",
+      "stitch_size": 135846,
+      "stitch_sha256": "8d5d7315140724059a00a8766f12be60ef1cfe9555ef1d1c84a65c2c174a85fe",
+      "specimen_sha256": "61babe73ea439de5f9a70a54b0cb858ce5df47a21b918678fd98d4e7ed716ac6",
+      "stitch_preview_sha256": "dbc41dff25b77a54120f814929eabaa40195f5badab02534487a6bcf56419214"
+    },
+    {
+      "path": "fonts/initials_medium",
+      "name": "Initials Medium",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 48,
+      "scale_percent": [
+        70,
+        200
+      ],
+      "ttf_size": 56920,
+      "ttf_sha256": "bcd575b2696825676d384c4b81ff24f5d4f751033dfbe196dcf15e81d36090fb",
+      "stitch_size": 199922,
+      "stitch_sha256": "26502a8219840357557dca127d469a8408184b997dd88796991541524e061c46",
+      "specimen_sha256": "44b84dc6ec2086ae13214674418ec2a63f36652bd3d436d213c510aff3b79d7b",
+      "stitch_preview_sha256": "2462d8de3998c6056384c1827b7622cdf36db741f57780c424813d04ecc047f9"
+    },
+    {
+      "path": "fonts/inkstitch_masego",
+      "name": "Ink/Stitch Masego",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 76,
+      "scale_percent": [
+        100,
+        150
+      ],
+      "ttf_size": 20712,
+      "ttf_sha256": "cb0f3a7ac54314f18fa339aa7c602ee6174b3525c87ebca6978ebcea85cbc74a",
+      "stitch_size": 129507,
+      "stitch_sha256": "1638778abf72b183b53c5fb1ae3e67034edf5d8c9e4be3b760dbd42f5f258c84",
+      "specimen_sha256": "3d2a7563e6e62dabe80446b7975564a5da7312688561119b06b86435df40a70c",
+      "stitch_preview_sha256": "fb103444e5bbf419a35df816796a68ccab5a89880a23da8d165a7ea8c4e72095"
+    },
+    {
+      "path": "fonts/invercelia",
+      "name": "Invercelia",
+      "author": "Célia Imbert Sabater",
+      "tags": [
+        "applique",
+        "display",
+        "monogram",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "CC-BY-SA-4.0",
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "underlying_licence": null,
+      "credit": "Invercelia by Célia Imbert Sabater, CC BY-SA 4.0",
+      "glyphs": 57,
+      "scale_percent": [
+        80,
+        300
+      ],
+      "ttf_size": 14304,
+      "ttf_sha256": "ddc2fb529241a0d8fce5cad578d4ae055ccdaaeddd6864e5e42898cbdde43848",
+      "stitch_size": 97021,
+      "stitch_sha256": "4bcdf01c17183076cae4eb86d3d0482bd3bfc0b33aac13f131803da6ae845b64",
+      "specimen_sha256": "62f68cc12b48d43d8dc273cb1dd52f8891d8b495e34e419bd404df3433ed34aa",
+      "stitch_preview_sha256": "7aeb83b3028699cf007aaf4660dc6a573b48e60a4190d9f55eaa0281e895e6f7"
+    },
+    {
+      "path": "fonts/jacquard_12",
+      "name": "Jacquard 12",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "sans_serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 154,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 20264,
+      "ttf_sha256": "8e70956f8a5a633d5924598e4cffdc499897feeb8083b74c02f98866e72ef1c5",
+      "stitch_size": 89549,
+      "stitch_sha256": "964b4d48b6a2578ff8262ea80bdcd1dc4b0097be68168475842dfc7eec9f7328",
+      "specimen_sha256": "913c6e02be6264c1a859edb1e80ed2b0247e89b023bb54d355285fb978790908",
+      "stitch_preview_sha256": "db423247efbb965f5739ca174f49f8e39ce2294218e47ea2b375d6da9661aab9"
+    },
+    {
+      "path": "fonts/jaquarda_bastarda_9",
+      "name": "Jaquarda Bastarda 9",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 328,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 44536,
+      "ttf_sha256": "2345843d0f7625719a642bf3338f75cd67d74084dc3d592f7a8566aa287c50ba",
+      "stitch_size": 85472,
+      "stitch_sha256": "c25e7e801a19d19cfa499f2bf1a5e3106770062ef53a79b57e1dc118a8cba082",
+      "specimen_sha256": "0f2ed80211c926ac9b46007f1d21ad11f32d820ae815e63a09d09ec36029ad92",
+      "stitch_preview_sha256": "0a7d026f69ccd1a609b85b9f0d9371d6ab93d54975a28e60f359a314fa8ce5bc"
+    },
+    {
+      "path": "fonts/jersey_15",
+      "name": "Jersey 15",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "sans_serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 162,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 16004,
+      "ttf_sha256": "374178687364910520fe89ebda6af6b64764c1e88d6d9019771ce7d13c350f7f",
+      "stitch_size": 106000,
+      "stitch_sha256": "f3f44f8b7bcee8dd39ece847dd79706fa40d4992bf3862f7919f695cc8ee7ae3",
+      "specimen_sha256": "4cabad051c341f9d07adc432cf393dc636f95759fbe8b0fdfb5d7145a3d2b66c",
+      "stitch_preview_sha256": "96095f25597338328ee80fef36eebd60351460d0c9c124ddbe0c197835665494"
+    },
+    {
+      "path": "fonts/kum_tsoan_relief",
+      "name": "Kum Tsoan Relief",
+      "author": "",
+      "tags": [
+        "applique",
+        "display",
+        "monogram",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 44,
+      "scale_percent": [
+        20,
+        500
+      ],
+      "ttf_size": 44068,
+      "ttf_sha256": "92644c12bd83de03ff30e14d805480b53af2fed4ebd4a6000a9f03ab20bf09a2",
+      "stitch_size": 184297,
+      "stitch_sha256": "d53d661c165a638539e2551e6ba5f4bc6ede89fc7689d72a7b52e348ce129ccf",
+      "specimen_sha256": "7443588c924bd068d730410f0bdf2fe3ca0f689294a2485c1221ac0ce3c04f01",
+      "stitch_preview_sha256": "14b8799fba312a8a6c171506153b7640058c45ef4900c27473e1f878ec601344"
+    },
+    {
+      "path": "fonts/kum_tsoan_tartan",
+      "name": "Kum Tsoan Tartan",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "multicolor",
+        "tartan",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 44,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 13484,
+      "ttf_sha256": "e06f2767a58500f7bef1b504f787f6943de5314ca6be14223ec931d1eb4386aa",
+      "stitch_size": 317530,
+      "stitch_sha256": "ae1f0cd24613faad67633de10157d1e8376c99413420244aebd776b192cf6e31",
+      "specimen_sha256": "6c4095ed46ab9b82f52c74c5c0a5b621a8e1b18af3889b1e580d10b5802e55a8",
+      "stitch_preview_sha256": "3c206e8f2ebcbdf5432f635a62812ffd028c0ea92623d559bce32744429bb154"
+    },
+    {
+      "path": "fonts/magnolia_bicolor",
+      "name": "Magnolia bicolor",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "multicolor",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 114,
+      "scale_percent": [
+        70,
+        150
+      ],
+      "ttf_size": 58584,
+      "ttf_sha256": "313ac28940daebdd7331845312432249a30947f457fad6e0a383f5cdf44a4712",
+      "stitch_size": 440235,
+      "stitch_sha256": "d2381f46142b2cac0a1d1c0c60b230f9a530e753cca2c6c6edcdaad4ad957344",
+      "specimen_sha256": "6ef09a10bc90338a1a1cd16fa3392aef9789073b63efb95a5e77584b12aa6394",
+      "stitch_preview_sha256": "840562d5838dfe6bb3c56709e15663f683eefe24f90032daefb237f6d6b50eb9"
+    },
+    {
+      "path": "fonts/magnolia_small",
+      "name": "Magnolia Small",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 114,
+      "scale_percent": [
+        25,
+        50
+      ],
+      "ttf_size": 52092,
+      "ttf_sha256": "7f990143159ddca5931ef85d19dc8d1bdfd33aa2ba86e9009be102c0531c8f9f",
+      "stitch_size": 202279,
+      "stitch_sha256": "1cbe40efdc153992db5e101cbd05458684a23a1fd71144d0b2b65398cdea79eb",
+      "specimen_sha256": "24b0e5503f3ca60eb519b6a928010cdda5d51e7541efba9faf7675374805ebc2",
+      "stitch_preview_sha256": "fef99d78a7fd8e29b5b689d8df2a514121aed4b924e098962ac778575386e1bb"
+    },
+    {
+      "path": "fonts/magnolia_tamed",
+      "name": "Magnolia tamed",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "multicolor",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 114,
+      "scale_percent": [
+        70,
+        150
+      ],
+      "ttf_size": 57656,
+      "ttf_sha256": "82fbfe00963b3b8e944582eabac2852f87b8fc27769de4fc1ee7efc155ce2826",
+      "stitch_size": 274314,
+      "stitch_sha256": "1e82039d4d8cae7f916a8b38f5a4a546afe4e95c395777980ce77135eba9f65d",
+      "specimen_sha256": "eebf1acf111fe89cfafd75e1c4f8bf2d8a701abf71c4480dcdf7bdeb644253c2",
+      "stitch_preview_sha256": "a2b997034d0f2f9d5f1c5e43407c410812e3679dab8aa8a4490d011888b50052"
+    },
+    {
+      "path": "fonts/mam_script",
+      "name": "MAM Script",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "italic",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 90,
+      "scale_percent": [
+        80,
+        200
+      ],
+      "ttf_size": 53116,
+      "ttf_sha256": "e2992ddff961a12ddcab4f88752e85941cd6f5faf1953d30dd2961878ff6ad29",
+      "stitch_size": 258591,
+      "stitch_sha256": "b5cbcb1ffca33d0ae912a5d98cf7c631462f46dce9ae2daeb65ff08974c5d080",
+      "specimen_sha256": "ec66d7777cc547751701d86a30d4502046f81213f572e4c20b7bfbdbf6560f2b",
+      "stitch_preview_sha256": "c09387c281067844ee7afaf556c1b066895935cd7db2ef5b7ed126199e699631"
+    },
+    {
+      "path": "fonts/manga_impact",
+      "name": "Manga Impact",
+      "author": "",
+      "tags": [
+        "display",
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 101,
+      "scale_percent": [
+        40,
+        200
+      ],
+      "ttf_size": 44788,
+      "ttf_sha256": "27e5741dd749210d0c3e823b6cbfd6001be0eca64b26c24cc21f949903b8d7b2",
+      "stitch_size": 285907,
+      "stitch_sha256": "030ecc046ce26d712fda2e3aba93f51594c89b57327e17dd9c954174c051df8c",
+      "specimen_sha256": "073d3c0e5969afbffdf1fc2e004e79c6e2ee34e44093cfd29c1261d06093dc24",
+      "stitch_preview_sha256": "7192aa1f52ef485bbcd87f80ce2515a77b4536784569225bd5c026373455ee06"
+    },
+    {
+      "path": "fonts/marifenda",
+      "name": "Marifenda",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 162,
+      "scale_percent": [
+        50,
+        100
+      ],
+      "ttf_size": 66104,
+      "ttf_sha256": "5ce0010c494e6f59a6104501ef8b37ab855ac10e78a2c464c06bde56f831cb74",
+      "stitch_size": 301845,
+      "stitch_sha256": "4dc492f1e4cc823e4d08328cc43cd1d1b1647f77a3ecb754074d0d62711207e0",
+      "specimen_sha256": "c9a53307029792c4a2bc714247b842aee16dc81062b304e9f4e818bbf73c66bb",
+      "stitch_preview_sha256": "de438317c360d743925a3c7ccee907203ccda52f25118c7b1dfa8c7466a3ff02"
+    },
+    {
+      "path": "fonts/medium_font",
+      "name": "Ink/Stitch Medium Font",
+      "author": "Lex Neva",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": null,
+      "credit": null,
+      "glyphs": 100,
+      "scale_percent": [
+        75,
+        150
+      ],
+      "ttf_size": 19236,
+      "ttf_sha256": "6941885efae6e1648685723ceff2a6b26849e12e49c031f63f7524b74b0b9a15",
+      "stitch_size": 125353,
+      "stitch_sha256": "d290d88f2bd89458f1d46bedb1a8f3a2ac5ae8306a12da06d9266f1c27b16e01",
+      "specimen_sha256": "a7fc6993b0f1dc4a58389934cfa6c988ea26a245fc4fd8ada1782a5fe4103c24",
+      "stitch_preview_sha256": "0db0f728b4f36de964a64d2a74655b7d0cc2f4145b31c6ab9435e38ac49edfe8"
+    },
+    {
+      "path": "fonts/milli_marif_bold",
+      "name": "Millimarif-bold20",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 103,
+      "scale_percent": [
+        75,
+        140
+      ],
+      "ttf_size": 36644,
+      "ttf_sha256": "874e6aec04e85dfac1bc1e8d1235c66183ff28ce403cc58f0aaeb46dcfb5f569",
+      "stitch_size": 618051,
+      "stitch_sha256": "6a78e9013b5fc2d2ad13b0d823577b3489fe607c10cd7d28f8330d86cc0228ae",
+      "specimen_sha256": "0f983e17759ee0638e7f50ef596a224ef4df144f4d0a3efd86107f28354a5776",
+      "stitch_preview_sha256": "e17b50363f407bd19c677599758406af19c751efbd7a1160a43173751e93f20e"
+    },
+    {
+      "path": "fonts/mimosa_large",
+      "name": "Mimosa Large",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 165,
+      "scale_percent": [
+        75,
+        150
+      ],
+      "ttf_size": 369424,
+      "ttf_sha256": "1983286f1f47f952071fced1a9a1ddc8e74b1c60de1843e027370fee589190b1",
+      "stitch_size": 289665,
+      "stitch_sha256": "a4c1ed0d191580132fab1d830f7794cc824479e62754b3a42792d8a9a72ac7fb",
+      "specimen_sha256": "ffd8dbb643e0ba1c86e2e71db626820168a7b658994177b65188e075f0572f1f",
+      "stitch_preview_sha256": "282dc46336c40238f85bb3e1e4c8fb292018689319547ac1d055ca2831926c94"
+    },
+    {
+      "path": "fonts/mimosa_medium",
+      "name": "Mimosa Medium",
+      "author": "",
+      "tags": [
+        "display",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 165,
+      "scale_percent": [
+        75,
+        150
+      ],
+      "ttf_size": 366468,
+      "ttf_sha256": "f3d1bf194a778f58ee8134419ffafd0e1244aa4366b05bafffecead816bdcebb",
+      "stitch_size": 369408,
+      "stitch_sha256": "4f46036552e1d6de9ef0deccd8b9733e7aae01fed7d7cab60588330ecafcafb7",
+      "specimen_sha256": "bd270a6935790ff6d4bc7a5cc7b5501de46b5914e02b5afba1eb6ac0b8a976e3",
+      "stitch_preview_sha256": "f9e41a1050a4400706594523cb0e68fa6ebad0de131d69cb3384b38b24475607"
+    },
+    {
+      "path": "fonts/montecarlo",
+      "name": "Montecarlo",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 800,
+      "scale_percent": [
+        80,
+        150
+      ],
+      "ttf_size": 475828,
+      "ttf_sha256": "bf43e652a2336f304f0a86819c1bbb69d778123859a87f804634522c39365f38",
+      "stitch_size": 1164918,
+      "stitch_sha256": "257002a66beb826987817f5a47c66cafdfa8b8de38af9fc320095050e2b01b47",
+      "specimen_sha256": "fb9e7c83ba23d7aa59446f2d3d5e596c145c1ec3e9868bfed974d9f927a580ce",
+      "stitch_preview_sha256": "6d7ac5c1bc7d52378a2654b6bb4f605c399facdfca65322be8f4c7e945ea72e9"
+    },
+    {
+      "path": "fonts/neon",
+      "name": "Néon",
+      "author": "",
+      "tags": [
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 635,
+      "scale_percent": [
+        50,
+        200
+      ],
+      "ttf_size": 408972,
+      "ttf_sha256": "e9af49628aed8cf578b40950b3ff6438f8c68740ee699cbe1d5066f2cf14ad5e",
+      "stitch_size": 1038028,
+      "stitch_sha256": "314a55a268e742e6d1dfd4476892aa0778c977b07e0965a4bb40d390fe063de6",
+      "specimen_sha256": "72e6e30326d4263e75ff3ab2ee0ac79cc338320e268c9087b4c6b4edba52f8eb",
+      "stitch_preview_sha256": "8039b5dee0d0f27573a38ae3b0d2361e1dd25b1670c1209712f5ef5700bd4762"
+    },
+    {
+      "path": "fonts/neon_blinking",
+      "name": "Néon blinking",
+      "author": "",
+      "tags": [
+        "running_stitch",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 642,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 505604,
+      "ttf_sha256": "5d735bb66375bd5463530bf131d895c50f0ec758e5e79e59cc97977bb9e47158",
+      "stitch_size": 429047,
+      "stitch_sha256": "c77e64a55690b4a59d7afdb1cf0001fc96d28d8e3f1ef7265ff34571299f1139",
+      "specimen_sha256": "c3cb1fc4f8eb106cdabfc8da2c44e3186467dbe223aa1db7a4e1f53af93c232b",
+      "stitch_preview_sha256": "ba5c27fb08b28430f435b5f2d1810dccb7aeb0c9f30f9f019cc11e8f9a840865"
+    },
+    {
+      "path": "fonts/noble",
+      "name": "Noble",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "handwriting",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 148,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 43132,
+      "ttf_sha256": "04107a07e16fbdebf61dcb001b13e9df0f979f811b9b8f722128078b6142990e",
+      "stitch_size": 176722,
+      "stitch_sha256": "6804c84b00a7adbd6b47eec0873205bf62ad0b68aa21ea35c99f5ed3b230cc1f",
+      "specimen_sha256": "73055fdba6e63dda3e9910ed9a759ef5db2321f60a880ef23023ce41804ceed9",
+      "stitch_preview_sha256": "66985744260160a685edcd1f9792948440b3bcc9df80ce58ccfa5c7a7cb99d3e"
+    },
+    {
+      "path": "fonts/pacificlo",
+      "name": "Pacificlo",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 125,
+      "scale_percent": [
+        80,
+        140
+      ],
+      "ttf_size": 41944,
+      "ttf_sha256": "6988bb53a84dcc18e4ccc30e2fb5b16794353cf7fb3a104fe0b10315f64727f5",
+      "stitch_size": 141168,
+      "stitch_sha256": "1cab1f651b946392d436b9359bc77ab6bf599b098c51a34ba9ae02f0639a9d3d",
+      "specimen_sha256": "d306c2e063c4cc405127f24b4a15feb223df2c243fa9d7934eef631dc50e7976",
+      "stitch_preview_sha256": "89072fc6b8e74c966227d2474d864939364045487cecc308492de0c0bad9db94"
+    },
+    {
+      "path": "fonts/pacificlo_tiny",
+      "name": "Pacificlo tiny",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 125,
+      "scale_percent": [
+        25,
+        55
+      ],
+      "ttf_size": 41984,
+      "ttf_sha256": "62ae79428bed6e7d33fa68a8d706f260055258cc3bd0b392cde8375b9661c11f",
+      "stitch_size": 172178,
+      "stitch_sha256": "b0905e00f75d8e9c2d80b84c7d0339ed3de9a7cb272050a90613e049e61b6a61",
+      "specimen_sha256": "c66d1d88d31e5892029293bbbcabd7e090e7b9ae2ce2414762a27ed45dd85b86",
+      "stitch_preview_sha256": "a8c50f5768d14c13c5bbc2556418ac67813445f3a53aa77fe710028099b76181"
+    },
+    {
+      "path": "fonts/paquerette",
+      "name": "Paquerette",
+      "author": "Françoise Lapierre Baillet",
+      "tags": [
+        "display",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "LicenseRef-public-domain",
+        "name": "Public domain",
+        "url": ""
+      },
+      "underlying_licence": {
+        "spdx": "CC0-1.0",
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "credit": null,
+      "glyphs": 113,
+      "scale_percent": [
+        90,
+        110
+      ],
+      "ttf_size": 344700,
+      "ttf_sha256": "d7fde73dc6893f6c0ddbc602eff711cdbfca382faf48314eac80e86e88e95967",
+      "stitch_size": 185386,
+      "stitch_sha256": "a33fd6559c7c5aba709c5c033a8ceba94b1d18aee91c48d40a6111e4465dc354",
+      "specimen_sha256": "655fd48f99ae98bb990109d8fcd37d60206e8182c2a3c9d9bc08450278b3c148",
+      "stitch_preview_sha256": "1be2d957b9d980b2f96ddf8a045a6306d0ba1b38a6754684279a2737a3379064"
+    },
+    {
+      "path": "fonts/pisankris",
+      "name": "Pisankris",
+      "author": "",
+      "tags": [
+        "display",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 110,
+      "scale_percent": [
+        70,
+        140
+      ],
+      "ttf_size": 50144,
+      "ttf_sha256": "d3beef58b89b51338773932abf55727715efce1ca0a899953c7240680311f4a9",
+      "stitch_size": 182656,
+      "stitch_sha256": "93154410b805663f3961dcd7cd62127a6688de8589b6b63e7047f9c0cb12dcf1",
+      "specimen_sha256": "b36fd62b8bf165d7ec073c4e80654857de4b0e4f72187a23ed72930fccb78c4d",
+      "stitch_preview_sha256": "89d877027a74a73b66e5fa613b9993c1402aead8f0fb78d59acc3762bfbb2b4d"
+    },
+    {
+      "path": "fonts/pixel10",
+      "name": "Pixel 10",
+      "author": "",
+      "tags": [
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 155,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 271300,
+      "ttf_sha256": "da360565eed841c86b979a8b98fccf7189c607614c90e9282061a189a17c5ba5",
+      "stitch_size": 943104,
+      "stitch_sha256": "77bd83d36aa868375fb009c7f59e84fb43195aeee6af22ef989c03e21f9fe7a4",
+      "specimen_sha256": "3cb62343d06c1d499208cb9dddc53dbc4f40325a3fc5266401eca7e7e45a0cbc",
+      "stitch_preview_sha256": "5106b6200a340fea317778b18233768f8f853ef534b5ad6c5aa992d199fbd67f"
+    },
+    {
+      "path": "fonts/sacramarif",
+      "name": "Sacramarif",
+      "author": "",
+      "tags": [
+        "handwriting",
+        "running_stitch",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 117,
+      "scale_percent": [
+        80,
+        150
+      ],
+      "ttf_size": 60800,
+      "ttf_sha256": "792a75795df1df991d168bfa539076a8410beb7b212245e51686cf14d17c32b0",
+      "stitch_size": 55827,
+      "stitch_sha256": "2f0f0c05318d54cb135f156abfd2957baac14da06c0327043f227667f778a8f0",
+      "specimen_sha256": "79a09b9399be81597d1aa3a9d856c8540b55a71b57da8fe54421442746f66258",
+      "stitch_preview_sha256": "46e3acd236f2deb03f9d8b2c266c4a223defd00dd4c95bf2bc206cea7ac5a140"
+    },
+    {
+      "path": "fonts/small_font",
+      "name": "Ink/Stitch Small Font",
+      "author": "Lex Neva",
+      "tags": [
+        "sans_serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": null,
+      "credit": null,
+      "glyphs": 98,
+      "scale_percent": [
+        70,
+        300
+      ],
+      "ttf_size": 18716,
+      "ttf_sha256": "21aafd9f99d73cb6fab64c16b5508cd23d583091eda42c52527c0fe140111146",
+      "stitch_size": 140702,
+      "stitch_sha256": "cf45dde571e3dfb8d388caacb46e6af45679e575ccb7065184a92e0b893005bc",
+      "specimen_sha256": "7167b6eb46555b1da0d82e3c4368683d733fc8b9f45db5cc99dc38c5697b8bfe",
+      "stitch_preview_sha256": "30688b98943880e351d9658c215d97b75775116a09632ab77b58132ef341b679"
+    },
+    {
+      "path": "fonts/tieralphabet",
+      "name": "Tieralphabet",
+      "author": "",
+      "tags": [
+        "crossstitch",
+        "display",
+        "monogram",
+        "multicolor",
+        "serif",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 26,
+      "scale_percent": [
+        90,
+        200
+      ],
+      "ttf_size": 7184,
+      "ttf_sha256": "5ef9cb419204a6ad871c904bc62da368a85239e1c78dd6ba4454863a3b750738",
+      "stitch_size": 197212,
+      "stitch_sha256": "169aa2a33b5f42ee4cb9e5ccdf6543333cd9bf9406abe3ea4536a38f54b90e86",
+      "specimen_sha256": "5ebc912fb48b9a3e4c4f906231e57cef5989c2b570a0b12d3aed40a56d610db7",
+      "stitch_preview_sha256": "b4c634830349ae4dd82a82dd9c0e069ada3f14dd629251f9edccb10e937b0926"
+    },
+    {
+      "path": "fonts/tt_directors",
+      "name": "TT Directors",
+      "author": "",
+      "tags": [
+        "display",
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 90,
+      "scale_percent": [
+        50,
+        140
+      ],
+      "ttf_size": 20936,
+      "ttf_sha256": "778df55f3096a8cf530609fa330e5c641015d0343149f892530f487004560495",
+      "stitch_size": 101542,
+      "stitch_sha256": "bb01daf92b416866cc3f680d0b13d1f19af2deecc680f96d3a2d51a057223775",
+      "specimen_sha256": "604be0688b2fba566f591428a34b8f5f9379fe57fa49b5a438435fd920979291",
+      "stitch_preview_sha256": "bcf163ac60b332b402db0e4bc3f82eee83780bfc69f962efce52a58167c8110b"
+    },
+    {
+      "path": "fonts/tt_masters",
+      "name": "TT Masters",
+      "author": "",
+      "tags": [
+        "display",
+        "sans_serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 115,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 44508,
+      "ttf_sha256": "09b50976b803291bebad85e0a82ec4b0306c86c5631cfa315d4b7d7c269136ec",
+      "stitch_size": 150625,
+      "stitch_sha256": "46b6c1d0b5630fd4082f5203cfa313f232e81409a5df4d3938a9e4c0b4b480ce",
+      "specimen_sha256": "7dfe73edc1f4b547e5b6f2087e1c2d53df698d508895f318ce3c5546dc55c18d",
+      "stitch_preview_sha256": "27dbfeaa57a742277a570a2aadf56d804793be6209b70ebf099acabb8b0c95f3"
+    },
+    {
+      "path": "fonts/venezia",
+      "name": "Venezia",
+      "author": "",
+      "tags": [
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 171,
+      "scale_percent": [
+        70,
+        180
+      ],
+      "ttf_size": 57268,
+      "ttf_sha256": "0053a7786b0ba957b6276e3739059eda234b1d4624615102e1a4eaae61f24bb4",
+      "stitch_size": 533448,
+      "stitch_sha256": "2c853a0f0b291864965434021cb822c1292926e5ee6afc6bc0dbc1bae5b73d83",
+      "specimen_sha256": "30bb1c836f4cc8659363dc6518b4220f1dbb64d4e2e3e20057d88abaf616766c",
+      "stitch_preview_sha256": "218fd5dc6a5a8c0d566a49f938506096b147c94313619a7bcee188d07bdeffc7"
+    },
+    {
+      "path": "fonts/venezia_small",
+      "name": "Venezia small",
+      "author": "",
+      "tags": [
+        "serif",
+        "tiny",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 171,
+      "scale_percent": [
+        35,
+        70
+      ],
+      "ttf_size": 67920,
+      "ttf_sha256": "bae8b1f2dab27d3d091e140e148996a311dc685d032de6bdc7db75c85afeccd8",
+      "stitch_size": 541842,
+      "stitch_sha256": "a8ce31ad2dbe045720abd001c7e551aae2fd0c09e04237dd9dd340ddbf3e24f4",
+      "specimen_sha256": "5899ca474801d64c67e17bb65f989d6d9c34735a7c432ac16dfb4b9db7514a8d",
+      "stitch_preview_sha256": "f1b20f089d928dc4af202e8c5a35bf2f6dc6903eb24b577efae2c79bedc58594"
+    },
+    {
+      "path": "fonts/violin_serif",
+      "name": "Violin Serif",
+      "author": "",
+      "tags": [
+        "serif",
+        "satin",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 100,
+      "scale_percent": [
+        80,
+        120
+      ],
+      "ttf_size": 42640,
+      "ttf_sha256": "8640d6ba8f1cb6ca418434c90b57696a2dc7421e779b620ddac0232605c1263d",
+      "stitch_size": 196352,
+      "stitch_sha256": "941c8895d4977205f20aa43b07f32d2e8283b472526a9a3ff789a3eacd147519",
+      "specimen_sha256": "2c116e917d976ea65664a87844c1a3b8c474f43248724ed6fe00f02b6604c7a6",
+      "stitch_preview_sha256": "285bb25622a9e23b803edb5c11d166860684a635127695eef93866792f59ea64"
+    },
+    {
+      "path": "fonts/western_light",
+      "name": "Western Light",
+      "author": "",
+      "tags": [
+        "display",
+        "monogram",
+        "multicolor",
+        "latin"
+      ],
+      "licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "underlying_licence": {
+        "spdx": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org"
+      },
+      "credit": null,
+      "glyphs": 164,
+      "scale_percent": [
+        50,
+        150
+      ],
+      "ttf_size": 91764,
+      "ttf_sha256": "fb21010b1cedc5a9deeafa95218e489f9e1afdd1dce865de1697bc289e053313",
+      "stitch_size": 239843,
+      "stitch_sha256": "505c7cd12ae53c5acd5818a74a22dc288af0700765efdbe81703f115b9e98240",
+      "specimen_sha256": "0be126df8d18d1b14dd1c31d3ed510fa5c87d73f46a514632f973f0aac42dbdc",
+      "stitch_preview_sha256": "053cdc92abd03b304fd9174d62daa3e7cf8bf3e3b33c2be03efe9ab889440860"
+    }
+  ]
 }
