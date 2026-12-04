@@ -1,0 +1,10 @@
+# The reviewed table (specs/0160-embroidery criterion 173): one table per upstream folder name,
+# with the underlying font's licence (an SPDX id, or `none` when drawn from scratch), the author
+# and the credit text a CC BY licence asks for. A person fills a row after reading the folder's
+# LICENSE file; a folder without a row stays out of the catalogue ("not reviewed yet").
+#
+# [folder_name]
+# underlying = "none"
+# author = "Name"
+# credit = "Font Name by Name"
+# note = "What was read."

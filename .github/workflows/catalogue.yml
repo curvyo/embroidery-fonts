@@ -1,0 +1,66 @@
+name: Catalogue update
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: catalogue-update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: catalogue
+          fetch-depth: 1
+      - name: Fast-forward main to upstream
+        run: |
+          git fetch --no-tags https://github.com/inkstitch/embroidery-fonts.git main:upstream-main
+          git push origin upstream-main:refs/heads/main
+          git worktree add ../upstream upstream-main
+      - name: Pinned converter
+        id: tool
+        run: echo "commit=$(sed -n 's/^commit = "\(.*\)"/\1/p' tool.toml)" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        with:
+          repository: curvyo/curvyo
+          ref: ${{ steps.tool.outputs.commit }}
+          path: converter
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: converter
+      - name: Build the converter
+        run: cargo build --release --locked -p curvyo-stitchfonts-ctl --manifest-path converter/Cargo.toml
+      - name: Convert and check
+        run: |
+          tool="$PWD/converter/target/release/curvyo-stitchfonts"
+          cp curvyo-catalogue.json "$RUNNER_TEMP/old-index.json"
+          for d in ../upstream/src/*/; do
+            n=$(basename "$d")
+            printf '%s\t%s\n' "$n" "$(git -C ../upstream log -1 --format='%H%x09%ct' -- "src/$n")"
+          done > "$RUNNER_TEMP/commits.tsv"
+          "$tool" convert --upstream ../upstream/src --commits "$RUNNER_TEMP/commits.tsv" --review review/underlying.toml --out .
+          "$tool" check --catalogue . --review review/underlying.toml --upstream ../upstream/src 2>&1 | tee "$RUNNER_TEMP/check.txt"
+          scripts/report.sh "$RUNNER_TEMP/old-index.json" "$RUNNER_TEMP/check.txt"
+      - name: Open the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -n "$(git status --porcelain -- . ':!pr-body.md')" ] || { echo "no change"; exit 0; }
+          branch="update/$(date +%F)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add -A
+          git commit -m "chore: catalogue update $(date +%F)"
+          git push origin "$branch"
+          label=()
+          if grep -q '^- ' <(sed -n '/Fonts entering/,/Changed folders/p' pr-body.md | grep -v '^- none$'); then label=(--label licence-change); fi
+          gh pr create --base catalogue --head "$branch" --title "Catalogue update $(date +%F)" --body-file pr-body.md "${label[@]}"

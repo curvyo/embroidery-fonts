@@ -1,0 +1,3 @@
+# The converter: `curvyo-stitchfonts-ctl` in https://github.com/curvyo/curvyo at this commit.
+# A change here is a converter bump and regenerates the whole catalogue (README, "How").
+commit = "38d80a514c6ad53f6263af9831851f7fce3444ef"
