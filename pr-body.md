@@ -1,6 +1,15 @@
-Weekly update from inkstitch/embroidery-fonts (converter `38d80a514c6a`).
+Weekly update from inkstitch/embroidery-fonts (converter `410d9d52131c`).
 
 ### Fonts entering
+- none
+
+### Fonts leaving
+- none
+
+### Fonts whose licence changed
+- none
+
+### Changed folders
 - fonts/abecedaire
 - fonts/abecedaire_small
 - fonts/allegria20
@@ -89,15 +98,6 @@ Weekly update from inkstitch/embroidery-fonts (converter `38d80a514c6a`).
 - fonts/venezia_small
 - fonts/violin_serif
 - fonts/western_light
-
-### Fonts leaving
-- none
-
-### Fonts whose licence changed
-- none
-
-### Changed folders
-- fonts/
 
 ### Sizes
 - Fonts in the catalogue: 88
