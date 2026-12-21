@@ -1,9 +1,12 @@
 # Licences
 
-Every folder of the upstream repository, with its own and its underlying font's licence (ADR 0099 rule 2). 88 of 142 folders are in the catalogue.
+Every folder of the upstream repository, with its own and its underlying font's licence (ADR 0099 rule 2). 88 of 147 folders are in the catalogue.
 
 | Folder | Licence | Underlying | In | Reason | Unmapped glyphs | Largest rounding (units) |
 |---|---|---|---|---|---|---|
+| Citizen_Body_small | - | - | no | folder name breaks the path rule | - | - |
+| Citizen_Head | - | - | no | folder name breaks the path rule | - | - |
+| Citizen_Head_small | - | - | no | folder name breaks the path rule | - | - |
 | abecedaire | SCC-BY-SA 4.0 | none | yes | - | 0 | 0.490 |
 | abecedaire_small | SCC-BY-SA 4.0 | none | yes | - | 0 | 0.490 |
 | ags_garamond_latin_grec | - | - | no | not an Ink/Stitch font | - | - |
@@ -72,6 +75,7 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | flowery_crosses | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | flowery_multicolor | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | fold_inkstitch | SIL Open Font License v1.1 | OFL-1.1 | no | Reserved Font Name (Fold) | - | - |
+| genesis | SIL Open Font License 1.1 | - | no | not reviewed yet | - | - |
 | geneva_rounded | SCC-BY-SA 2.5 | - | no | licence not on the list (SCC-BY-SA 2.5) | - | - |
 | geneva_simple | SCC-BY-SA 2.5 | - | no | licence not on the list (SCC-BY-SA 2.5) | - | - |
 | gingo200 | SCC-BY-SA 4.0 | none | yes | - | 0 | 0.000 |
@@ -93,6 +97,7 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | jacquard_12 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.443 |
 | jaquarda_bastarda_9 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 1 | 0.487 |
 | jersey_15 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.465 |
+| kalinux | Ubuntu licence | - | no | licence not on the list (Ubuntu licence) | - | - |
 | kum_tsoan_AGS | - | - | no | folder name breaks the path rule | - | - |
 | kum_tsoan_relief | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
 | kum_tsoan_tartan | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
