@@ -1,9 +1,12 @@
 # Licences
 
-Every folder of the upstream repository, with its own and its underlying font's licence (ADR 0099 rule 2). 88 of 142 folders are in the catalogue.
+Every folder of the upstream repository, with its own and its underlying font's licence (ADR 0099 rule 2). 88 of 151 folders are in the catalogue.
 
 | Folder | Licence | Underlying | In | Reason | Unmapped glyphs | Largest rounding (units) |
 |---|---|---|---|---|---|---|
+| Citizen_Body_small | - | - | no | folder name breaks the path rule | - | - |
+| Citizen_Head | - | - | no | folder name breaks the path rule | - | - |
+| Citizen_Head_small | - | - | no | folder name breaks the path rule | - | - |
 | abecedaire | SCC-BY-SA 4.0 | none | yes | - | 0 | 0.490 |
 | abecedaire_small | SCC-BY-SA 4.0 | none | yes | - | 0 | 0.490 |
 | ags_garamond_latin_grec | - | - | no | not an Ink/Stitch font | - | - |
@@ -45,6 +48,7 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | chicken_scratch | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
 | chopin | SCC-BY-SA 4.0 | LicenseRef-public-domain | yes | - | 0 | 0.000 |
 | circular_3letters_monogram | SCC-BY-SA 4.0 | none | yes | - | 78 | 0.062 |
+| coeur_de_mamie | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | cogs_KOR | - | - | no | folder name breaks the path rule | - | - |
 | colorful | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
 | computer | - | - | no | not an Ink/Stitch font | - | - |
@@ -72,6 +76,8 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | flowery_crosses | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | flowery_multicolor | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | fold_inkstitch | SIL Open Font License v1.1 | OFL-1.1 | no | Reserved Font Name (Fold) | - | - |
+| fornow | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
+| genesis | SIL Open Font License 1.1 | - | no | not reviewed yet | - | - |
 | geneva_rounded | SCC-BY-SA 2.5 | - | no | licence not on the list (SCC-BY-SA 2.5) | - | - |
 | geneva_simple | SCC-BY-SA 2.5 | - | no | licence not on the list (SCC-BY-SA 2.5) | - | - |
 | gingo200 | SCC-BY-SA 4.0 | none | yes | - | 0 | 0.000 |
@@ -93,6 +99,7 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | jacquard_12 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.443 |
 | jaquarda_bastarda_9 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 1 | 0.487 |
 | jersey_15 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.465 |
+| kalinux | Ubuntu licence | - | no | licence not on the list (Ubuntu licence) | - | - |
 | kum_tsoan_AGS | - | - | no | folder name breaks the path rule | - | - |
 | kum_tsoan_relief | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
 | kum_tsoan_tartan | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
@@ -130,6 +137,7 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | pixel10 | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
 | precious | SIL Open Font License v1.1 | GPL-3.0-or-later | no | permission granted to Ink/Stitch only | - | - |
 | priscilla | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
+| rigart | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | roaring_twenties_KOR | - | - | no | folder name breaks the path rule | - | - |
 | roaring_twenties_KOR_small | - | - | no | folder name breaks the path rule | - | - |
 | roman_ags | SIL Open Font License v1.1 | LPPL-1.3c | no | underlying licence not on the list (LPPL-1.3c) | - | - |
@@ -138,6 +146,7 @@ Every folder of the upstream repository, with its own and its underlying font's 
 | small_font | SIL Open Font License v1.1 | none | yes | - | 0 | 0.494 |
 | stebor_AGS | - | - | no | folder name breaks the path rule | - | - |
 | sunset | - | - | no | not an Ink/Stitch font | - | - |
+| therese | CC BY-NC-SA 4.0 | - | no | licence not on the list (CC BY-NC-SA 4.0) | - | - |
 | tieralphabet | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.391 |
 | tt_directors | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
 | tt_masters | SIL Open Font License v1.1 | OFL-1.1 | yes | - | 0 | 0.000 |
